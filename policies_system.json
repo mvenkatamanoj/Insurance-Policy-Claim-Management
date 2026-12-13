@@ -1,0 +1,11 @@
+[
+  {
+    "policy_id": 101,
+    "holder": "Manoj",
+    "policy_type": "health",
+    "premium": 45000.0,
+    "coverage": 2.0,
+    "renewal_date": "2027-01-05",
+    "claims": []
+  }
+]
